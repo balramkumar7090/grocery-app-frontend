@@ -17,6 +17,7 @@ const Auth = () => {
         email,
         password,
       });
+      console.log(data)
       if (data.success) {
         toast.success(data.message);
         navigate("/");
